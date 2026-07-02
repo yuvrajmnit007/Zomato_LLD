@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/yuvraj/Desktop/system design/Zomato_lld",
+      "program": "/Users/yuvraj/Desktop/system design/Zomato_lld/build/Debug/outDebug"
+    }
+  ]
+}
